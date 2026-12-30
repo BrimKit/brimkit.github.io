@@ -1,4 +1,4 @@
-# [BrimKit Organisation](https://brimkit.github.io)
+# [BrimKit Apps](https://brimkit.github.io)
 
 
 ## Our Organisation Main Site.
