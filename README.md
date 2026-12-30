@@ -1,7 +1,7 @@
 # [BrimKit Organisation](https://brimkit.github.io)
 
 
-## Introduction To Our Organisation Main Site.
+## Our Organisation Main Site.
 
 ## What's BrimKit Organisation？
 
