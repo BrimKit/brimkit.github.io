@@ -2,7 +2,7 @@
 
 
 
-# [BrimKit Apps (Stored In Daniel-Pow's GitHub)](https://github.com/Daniel-Pow)
+## [BrimKit Apps Are Stored In Daniel-Pow's GitHub Account Publicly.](https://github.com/Daniel-Pow)
 
 
 ## Our Organisation Main Site.
