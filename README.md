@@ -1,23 +1,33 @@
-# [BrimKit Organisation - Page](https://brimkit.github.io)
+# [BrimKit Organisation](https://brimkit.github.io)
 
 
 ## Introduction To Our Organisation Main Site.
 
-## What's It？
+## What's BrimKit Organisation？
 
 
-It is a site to introduce the organisation and our projects. The site is licenced under the AGPL-3.0-or-later.
+BrimKit Organisation is a hold by [Daniel-Pow](https://daniel-pow.github.io), to develop open-source applications for daily use. 
+
+
+## Our Projects :
+
+
+### BrimKit
+
+
+BrimKit is an all-in-one music practice app for Android, Linux, Windows, and macOS, with a metronome, tuner, practice tracker, voice recorder, score maker.
+
+[Press here for more information of BrimKit →](https://daniel-pow.github.io/BrimKit-App)
+
 
 
 ## Contact:
 
 
-Report Issues on GitHub Issues.
+### Report Issues of This Site on GitHub Issues.
 
 
 [GitHub Issues](https://github.com/BrimKit/brimkit.github.io/issues)
-
-
 
 
 
