@@ -1,4 +1,8 @@
-# [BrimKit Apps](https://brimkit.github.io)
+# [BrimKit Organisation](https://brimkit.github.io)
+
+
+
+# [BrimKit Apps (Stored In Daniel-Pow's GitHub)](https://github.com/Daniel-Pow)
 
 
 ## Our Organisation Main Site.
