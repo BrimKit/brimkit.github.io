@@ -17,8 +17,10 @@ BrimKit Organisation is a hold by [Daniel-Pow](https://daniel-pow.github.io), to
 
 BrimKit is an all-in-one music practice app for Android, Linux, Windows, and macOS, with a metronome, tuner, practice tracker, voice recorder, score maker.
 
-[Press here for more information of BrimKit →](https://daniel-pow.github.io/BrimKit-App)
+[Press here for the offical website of BrimKit →](https://daniel-pow.github.io/BrimKit-App)
 
+
+[Press here for the GitHub of BrimKit →](https://github.com/Daniel-Pow/BrimKit)
 
 
 ## Contact:
